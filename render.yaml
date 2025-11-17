@@ -1,0 +1,5 @@
+services:
+  - type: worker
+    name: moodle-notifier
+    env: python
+    startCommand: python moodle_notifier.py
